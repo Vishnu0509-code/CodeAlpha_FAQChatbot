@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "category": "Membership",
+    "question": "How do I join the cybersecurity student club?",
+    "answer": "You can join anytime by filling out the membership form on our club portal or Discord #welcome channel and attending a general body meeting. No application fee or prior experience is required."
+  },
+  {
+    "id": 2,
+    "category": "Membership",
+    "question": "Do I need prior cybersecurity or hacking experience to join?",
+    "answer": "Not at all! Most members start as complete beginners. We run beginner-friendly tracks covering Linux basics, networking, and introductory CTF challenges alongside advanced sessions."
+  },
+  {
+    "id": 3,
+    "category": "Membership",
+    "question": "Is there a membership fee or annual dues?",
+    "answer": "General membership is completely free for all currently enrolled students. Optional team jerseys or paid external conference trips may have separate subsidized costs."
+  },
+  {
+    "id": 4,
+    "category": "Membership",
+    "question": "Can non-computer science majors join the club?",
+    "answer": "Yes! We welcome students from all majors, including engineering, business, law, data science, and humanities. Cybersecurity benefits from policy, management, and interdisciplinary perspectives."
+  },
+  {
+    "id": 5,
+    "category": "Meetings & Schedule",
+    "question": "When and where are weekly club meetings held?",
+    "answer": "General meetings are held every Wednesday from 6:00 PM to 7:30 PM in Engineering Building Room 204. A livestream link is posted in Discord #announcements 15 minutes before we start."
+  },
+  {
+    "id": 6,
+    "category": "Meetings & Schedule",
+    "question": "Are meetings recorded if I have a class conflict?",
+    "answer": "Yes, most workshops and guest talks are recorded and uploaded to our internal Drive and #resources channel within 48 hours. Live lab exercises are also documented in written walkthroughs."
+  },
+  {
+    "id": 7,
+    "category": "Meetings & Schedule",
+    "question": "How do I stay updated on club events and announcements?",
+    "answer": "Join our Discord server and subscribe to the club calendar linked in #calendar. We also send a biweekly email newsletter summarizing upcoming workshops, CTFs, and career opportunities."
+  },
+  {
+    "id": 8,
+    "category": "Communication",
+    "question": "How do I get an invite to the club Discord server?",
+    "answer": "You can access the Discord invite link through the campus student organizations portal or by emailing cybersec-club@university.edu from your university email address for verification."
+  },
+  {
+    "id": 9,
+    "category": "Communication",
+    "question": "Who should I contact for general helpdesk questions or technical support?",
+    "answer": "Post in the #helpdesk channel on Discord for the fastest response from officers and mentors. For private or account-related issues, email cybersec-club@university.edu or DM a Discord officer."
+  },
+  {
+    "id": 10,
+    "category": "CTF & Competitions",
+    "question": "What is a CTF (Capture The Flag) competition?",
+    "answer": "A CTF is a gamified cybersecurity competition where participants solve security puzzles—such as web exploitation, cryptography, forensics, reverse engineering, and binary exploitation—to find hidden text strings called flags."
+  },
+  {
+    "id": 11,
+    "category": "CTF & Competitions",
+    "question": "How do I join the club's competitive CTF team?",
+    "answer": "Join the #ctf channel on Discord and attend our Friday evening CTF practice sessions at 5:00 PM. We form teams before each competition based on interest, and everyone is welcome to participate."
+  },
+  {
+    "id": 12,
+    "category": "CTF & Competitions",
+    "question": "What CTF platforms should beginners practice on?",
+    "answer": "We recommend starting with picoCTF, OverTheWire (Bandit), TryHackMe's Pre-Security path, and Hack The Box Starting Point. Check #resources in Discord for our curated beginner roadmap."
+  },
+  {
+    "id": 13,
+    "category": "CTF & Competitions",
+    "question": "Does the club cover registration fees for competitions?",
+    "answer": "Most online CTFs are free, and for major regional or collegiate competitions (like CCDC, CPTC, or NCL), the club budget typically covers or heavily subsidizes student registration fees."
+  },
+  {
+    "id": 14,
+    "category": "Workshops & Training",
+    "question": "What topics are covered in your hands-on workshops?",
+    "answer": "Our workshops cover Linux command line, networking and Wireshark, web security (OWASP Top 10), Python scripting for security, cryptography, digital forensics, cloud security, and incident response."
+  },
+  {
+    "id": 15,
+    "category": "Workshops & Training",
+    "question": "What laptop specs or software do I need for workshops?",
+    "answer": "Any laptop with at least 8 GB of RAM and 30 GB of free disk space works well. We recommend installing VirtualBox or VMware, VS Code, and Python 3. Cloud-based browser labs are available if your laptop is older."
+  },
+  {
+    "id": 16,
+    "category": "Workshops & Training",
+    "question": "Should I install Kali Linux directly on my laptop?",
+    "answer": "No, we strongly recommend running Kali Linux inside a virtual machine (VirtualBox, VMware, or UTM on Apple Silicon) or using WSL2 on Windows rather than dual-booting or overwriting your main OS."
+  },
+  {
+    "id": 17,
+    "category": "Lab Environment & Access",
+    "question": "How do I connect to the club's sandbox lab VPN?",
+    "answer": "Once verified in Discord, request a VPN configuration file in #lab-access. Import the `.ovpn` file into OpenVPN Connect to reach the isolated lab subnet (`10.10.x.x`). Never test lab tools outside this network."
+  },
+  {
+    "id": 18,
+    "category": "Lab Environment & Access",
+    "question": "What should I do if my lab VPN connection fails or times out?",
+    "answer": "First check that you are not on a restricted guest Wi-Fi network blocking UDP port 1194, verify your `.ovpn` config has not expired, and restart OpenVPN Connect. If it still fails, share the error log in #helpdesk."
+  },
+  {
+    "id": 19,
+    "category": "Lab Environment & Access",
+    "question": "How do I reset my club lab portal password or enable 2FA?",
+    "answer": "Use the 'Forgot Password' link on the lab portal with your university email. To enable two-factor authentication (2FA), go to Profile > Security Settings and scan the QR code with an authenticator app."
+  },
+  {
+    "id": 20,
+    "category": "Lab Environment & Access",
+    "question": "Where can I download virtual machines for offline practice?",
+    "answer": "We host approved practice VMs and checksum files on the club's internal lab server (accessible over the VPN). Always verify the SHA-256 hash after downloading and keep VMs on a host-only network."
+  },
+  {
+    "id": 21,
+    "category": "Ethics & Policy",
+    "question": "What are the club's ethical hacking rules and code of conduct?",
+    "answer": "Only test, scan, or exploit systems that you own or have explicit written permission to target—such as designated club labs and CTF platforms. Unauthorized access to campus or external systems results in immediate removal."
+  },
+  {
+    "id": 22,
+    "category": "Ethics & Policy",
+    "question": "What should I do if I discover a real security vulnerability on campus?",
+    "answer": "Stop testing immediately, do not download or modify any data, and do not share the bug publicly. Report it promptly to the university IT Security Office and optionally notify a club faculty advisor for responsible disclosure guidance."
+  },
+  {
+    "id": 23,
+    "category": "Ethics & Policy",
+    "question": "Can I use club tools like Nmap or Burp Suite on campus Wi-Fi?",
+    "answer": "No! Running active scanners or exploitation tools against campus Wi-Fi or university IPs is strictly prohibited and can trigger automated IT lockouts. Only use those tools inside isolated host-only VMs or over the club sandbox VPN."
+  },
+  {
+    "id": 24,
+    "category": "Certifications & Study Groups",
+    "question": "Does the club offer study groups for cybersecurity certifications?",
+    "answer": "Yes! We run semester-long study groups for CompTIA Security+, Network+, and introductory ISC2 CC. Check #certifications in Discord for the current schedule, practice exams, and peer notes."
+  },
+  {
+    "id": 25,
+    "category": "Certifications & Study Groups",
+    "question": "Are student discounts or free exam vouchers available for certifications?",
+    "answer": "CompTIA offers academic store discounts with a valid `.edu` email, and ISC2 periodically provides free CC exam vouchers. We also raffle sponsor-donated vouchers each semester to active club members."
+  },
+  {
+    "id": 26,
+    "category": "Resources & Hardware",
+    "question": "Can I borrow hardware like Raspberry Pis, Wi-Fi adapters, or lockpicking kits?",
+    "answer": "Active members can check out hardware kits from the club cabinet for up to two weeks by submitting a loan request in #hardware-loans and showing a student ID. Kits include Raspberry Pis, SDR dongles, and practice locks."
+  },
+  {
+    "id": 27,
+    "category": "Resources & Hardware",
+    "question": "Do you have free learning resources or book recommendations?",
+    "answer": "Yes! In #resources you will find links to free courses (PortSwigger Web Security Academy, Cybrary, TryHackMe free rooms), university library e-books like 'The Web Application Hacker's Handbook', and officer-written cheat sheets."
+  },
+  {
+    "id": 28,
+    "category": "Careers & Networking",
+    "question": "Does the club help with cybersecurity internships and resume reviews?",
+    "answer": "Yes! We host resume review nights every semester, mock technical interviews, and recruiter panels with alumni working in SOC, pentesting, and cloud security roles. Job leads are posted regularly in #careers."
+  },
+  {
+    "id": 29,
+    "category": "Leadership & Volunteering",
+    "question": "How can I volunteer, lead a workshop, or run for a club officer position?",
+    "answer": "Any member can pitch a lightning talk or workshop in #workshop-ideas—officers will help you prep slides and labs. Officer elections are held every April, and committee helper roles open at the start of each semester."
+  },
+  {
+    "id": 30,
+    "category": "Events & Sponsorships",
+    "question": "How can a company or alumnus sponsor the club or give a guest talk?",
+    "answer": "Thank you for your interest! Companies and alumni interested in hosting a tech talk, recruiting session, or sponsoring our annual CTF can email cybersec-club@university.edu to request our sponsorship packet."
+  }
+]
